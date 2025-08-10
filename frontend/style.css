@@ -1,0 +1,132 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #111214;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Wrapper to center the form */
+.form-wrapper {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+/* Form container box */
+.form-container {
+  background-color: #ffffff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-container input,
+.form-container select,
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  display: block;
+}
+
+.form-container select {
+  background-color: #fff;
+}
+
+/* Password toggle icon */
+.password-toggle {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #555;
+}
+
+/* Checkbox & Remember me */
+.remember-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.remember-container input[type="checkbox"] {
+  width: auto;
+  accent-color: #007bff;
+}
+
+/* Button */
+.form-container button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Link section */
+.switch-link {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.switch-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.switch-link a:hover {
+  text-decoration: underline;
+}
+
+/* Media Query for Small Screens */
+@media screen and (max-width: 600px) {
+  .form-container {
+    padding: 20px;
+  }
+
+  .form-container input,
+  .form-container select,
+  .form-container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .password-toggle {
+    top: 10px;
+    font-size: 16px;
+  }
+}
+
+
